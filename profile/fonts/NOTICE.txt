@@ -1,0 +1,2 @@
+Fonts: Bricolage Grotesque and Fragment Mono are licensed under the SIL Open Font License 1.1.
+Files come from the @fontsource npm packages (latin subset, woff).
